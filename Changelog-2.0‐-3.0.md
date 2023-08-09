@@ -2,6 +2,11 @@
 * Précision sur la langue maternelle
 * Armures modifiées : valeur en points d'armure du UP désormais.
 
+### Avantages et désavantages :
+* Création de perso de haute société totalement refaite (emploi des règles d'aristocratie du UP + règles dédiées aux non-nobles).
+* Plus d'idées pour l'emploi des avantages du UP!System en lien avec l'univers de Fading Suns
+* Règles pour les grades militaires insérées depuis Legions of the Empire.
+
 ### Occultisme :
 * chemins psi sont renommés en voies.
 * Augure : lien sympathique activé après méditation d'une heure et pour une seule seulement.
