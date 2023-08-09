@@ -1,4 +1,9 @@
-* Ajout des règles sur Qlippoths et démons
-* Ajout des règles sur l'antinomie
+### Règles générales :
 * Précision sur la langue maternelle
 * Armures modifiées : valeur en points d'armure du UP désormais.
+
+### Règles secrètes :
+* Ajout des règles sur Qlippoths et démons
+* Ajout des règles sur l'antinomie
+* Pour ceux qui aiment baver, ajout des règles sur le sathraïsme. 
+
