@@ -5,5 +5,5 @@
 ### Règles secrètes :
 * Ajout des règles sur Qlippoths et démons
 * Ajout des règles sur l'antinomie
-* Pour ceux qui aiment baver, ajout des règles sur le sathraïsme. 
+* Pour ceux qui aiment baver, ajout des règles sur le sathraïsme. Moi j'adore baver. Voilà.
 
