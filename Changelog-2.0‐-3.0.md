@@ -3,7 +3,8 @@
 * Armures modifiées : valeur en points d'armure du UP désormais.
 
 ### Avantages et désavantages :
-* Création de perso de haute société totalement refaite (emploi des règles d'aristocratie du UP + règles dédiées aux non-nobles).
+* Création de perso de haute société totalement refaite (emploi des règles d'aristocratie du UP + règles dédiées aux non-nobles) et réétagement des rangs guildes/église pour coller avec la nouvelle échelle petite noblesse (2 rangs)/couronne héraldique (5 rangs et +).
+* Ajout des rangs d'aristocratie alien, de tous les rangs de toutes les guildes et ordres religieux.
 * Plus d'idées pour l'emploi des avantages du UP!System en lien avec l'univers de Fading Suns
 * Règles pour les grades militaires insérées depuis Legions of the Empire.
 
