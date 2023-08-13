@@ -13,7 +13,7 @@
 * Armures fournissent des points d'armure UP maintenant, plus de la réduction directe (trop puissant).
 * Shields un peu revus, ajout des règles de suintage notamment.
 * Cybernétique un peu refondue et précisée.
-* Règles de modification, de changement de niveau tech et de prix en fonction de la rareté complètement revues (renvoi massif aux règles standard du UP).
+* Règles de modification, de mode, de changement de niveau tech et de prix en fonction de la rareté complètement revues (renvoi massif aux règles standard du UP).
 
 ### Styles de combat :
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
