@@ -12,6 +12,7 @@
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
 * Armures fournissent des points d'armure UP maintenant, plus de la réduction directe (trop puissant).
 * Shields un peu revus, ajout des règles de suintage notamment.
+* Cybernétique un peu refondue et précisée.
 
 ### Styles de combat :
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
