@@ -1,6 +1,6 @@
 ### Règles générales :
 * Précision sur la langue maternelle
-* Armures modifiées : valeur en points d'armure du UP désormais.
+* Radiations renvoient au UP standard désormais.
 
 ### Avantages et désavantages :
 * Création de perso de haute société totalement refaite (emploi des règles d'aristocratie du UP + règles dédiées aux non-nobles) et réétagement des rangs guildes/église pour coller avec la nouvelle échelle petite noblesse (2 rangs)/couronne héraldique (5 rangs et +).
