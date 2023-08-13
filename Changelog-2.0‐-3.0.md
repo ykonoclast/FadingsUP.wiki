@@ -8,6 +8,11 @@
 * Plus d'idées pour l'emploi des avantages du UP!System en lien avec l'univers de Fading Suns
 * Règles pour les grades militaires insérées depuis Legions of the Empire.
 
+### Matériel :
+* Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
+* Armures fournissent des points d'armure UP maintenant, plus de la réduction directe (trop puissant).
+* Shields un peu revus, ajout des règles de suintage notamment.
+
 ### Occultisme :
 * chemins psi sont renommés en voies.
 * Augure : lien sympathique activé après méditation d'une heure et pour une seule scène seulement.
