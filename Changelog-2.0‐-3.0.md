@@ -13,6 +13,11 @@
 * Armures fournissent des points d'armure UP maintenant, plus de la réduction directe (trop puissant).
 * Shields un peu revus, ajout des règles de suintage notamment.
 
+### Styles de combat :
+* Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
+* Ajout du style eskatonique Bharata zho veda (et non Klaatu barada nikto, pour ceux qui ont la réf).
+
+
 ### Occultisme :
 * chemins psi sont renommés en voies.
 * Augure : lien sympathique activé après méditation d'une heure et pour une seule scène seulement.
