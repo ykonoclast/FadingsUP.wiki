@@ -19,6 +19,7 @@
 
 ### Styles de combat :
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
+* Serpentis capa2 uniquement sur un point d'anima
 * Ajout du style eskatonique Bharata zho veda (et non Klaatu barada nikto, pour ceux qui ont la réf).
 
 
