@@ -14,7 +14,7 @@
 * Shields un peu revus, ajout des règles de suintement notamment.
 * Cybernétique un peu refondue et précisée.
 * précision sur la cadence de tir (utilisée telle quelle en UP)
-* Règles de modification, de mode, de changement de niveau tech et de prix en fonction de la rareté complètement revues (renvoi massif aux règles standard du UP).
+* Règles de modification, de disponibilité, de mode, de changement de niveau tech et de prix en fonction de la rareté complètement revues (renvoi massif aux règles standard du UP).
 * Ajout des règles pour les astronefs, ha vous êtes gâtés mes gorrets!
 
 ### Styles de combat :
