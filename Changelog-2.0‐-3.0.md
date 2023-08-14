@@ -24,7 +24,8 @@
 
 ### Occultisme :
 * chemins psi sont renommés en voies.
-* Augure : lien sympathique activé après méditation d'une heure et pour une seule scène seulement.
+* Sympathie : lien sympathique activé après méditation d'une heure et pour une seule scène seulement.
+* Augure : partie futur du rang 3 placée dans le rang 5.
 * Ajouts des rituels de théurgie de Priests of the Celestial Sun.
 
 ### Règles secrètes :
