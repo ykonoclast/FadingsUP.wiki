@@ -15,6 +15,7 @@
 * Cybernétique un peu refondue et précisée.
 * précision sur la cadence de tir (utilisée telle quelle en UP)
 * Règles de modification, de mode, de changement de niveau tech et de prix en fonction de la rareté complètement revues (renvoi massif aux règles standard du UP).
+* Ajout des règles pour les astronefs, ha vous êtes gâtés mes gorrets!
 
 ### Styles de combat :
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
