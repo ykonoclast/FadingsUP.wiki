@@ -11,7 +11,7 @@
 ### Matériel :
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
 * Armures fournissent des points d'armure UP maintenant, plus de la réduction directe (trop puissant).
-* Shields un peu revus, ajout des règles de suintage notamment.
+* Shields un peu revus, ajout des règles de suintement notamment.
 * Cybernétique un peu refondue et précisée.
 * précision sur la cadence de tir (utilisée telle quelle en UP)
 * Règles de modification, de mode, de changement de niveau tech et de prix en fonction de la rareté complètement revues (renvoi massif aux règles standard du UP).
