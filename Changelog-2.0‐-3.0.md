@@ -21,6 +21,7 @@
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
 * Serpentis capa2 uniquement sur un point d'anima
 * Ajout du style eskatonique Bharata zho veda (et non Klaatu barada nikto, pour ceux qui ont la réf).
+* Ajouts des styles de combat de Children of the Gods
 
 
 ### Occultisme :
@@ -30,6 +31,7 @@
 * Ajouts des rituels de théurgie de Priests of the Celestial Sun.
 * Incréments d'effet limités par le rang d'arcane désormais (auparavant déjà dans pas mal de pouvoir, juste règle générale maintenant).
 * ND pour résister à la pulsion est maintenant 5*pulsion
+* Ajouts de l'occultisme de Children of the Gods
 
 ### Règles secrètes :
 * Ajout des règles sur Qlippoths et démons
