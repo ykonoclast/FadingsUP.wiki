@@ -28,6 +28,8 @@
 * Sympathie : lien sympathique activé après méditation d'une heure et pour une seule scène seulement.
 * Augure : partie futur du rang 3 placée dans le rang 5.
 * Ajouts des rituels de théurgie de Priests of the Celestial Sun.
+* Incréments d'effet limités par le rang d'arcane désormais (auparavant déjà dans pas mal de pouvoir, juste règle générale maintenant).
+* ND pour résister à la pulsion est maintenant 5*pulsion
 
 ### Règles secrètes :
 * Ajout des règles sur Qlippoths et démons
