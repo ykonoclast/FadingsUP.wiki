@@ -32,6 +32,7 @@
 * Incréments d'effet limités par le rang d'arcane désormais (auparavant déjà dans pas mal de pouvoir, juste règle générale maintenant).
 * ND pour résister à la pulsion est maintenant 5*pulsion
 * Ajouts de l'occultisme de Children of the Gods
+* tempête de Vis est type shock, avec suintemenet à travers les boucliers.
 
 ### Règles secrètes :
 * Ajout des règles sur Qlippoths et démons
