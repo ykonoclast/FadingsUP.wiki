@@ -40,6 +40,9 @@
 * Pour ceux qui aiment baver, ajout des règles sur le sathraïsme. Moi j'adore baver. Voilà.
 * Ajout des pouvoirs de la voie insivible et des favyanas.
 
+### Fiche :
+* ajout du seuil de séquelle (mais oui, je sais, c'est vraiment petit, en fait ça passe bien uniquement sur une imprimante de haute qualité)
+
 ### Renoncements : ce document est assez ancien et il serait difficile de tout reprendre, donc :
 * Une partie du cadre de page reste pixellisée. Il faudrait reprendre tout l'habillage.
 * Le chaos règne sur l'emploi des majuscules après ":", j'ai corrigé ma façon d'écrire en six ans, tout n'est donc pas cohérent.
