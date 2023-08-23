@@ -7,6 +7,8 @@
 * Ajout des rangs d'aristocratie alien, de tous les rangs de toutes les guildes et ordres religieux.
 * Plus d'idées pour l'emploi des avantages du UP!System en lien avec l'univers de Fading Suns
 * Règles pour les grades militaires insérées depuis Legions of the Empire.
+* Ajout des mutations
+* Ajout des rangs et d'un avantage occulte des Hironems
 
 ### Matériel :
 * Possède désormais un chapitre dédié car les règles générales devenaient un peu trop longues.
@@ -33,6 +35,7 @@
 * ND pour résister à la pulsion est maintenant 5*pulsion
 * Ajouts de l'occultisme de Children of the Gods
 * tempête de Vis est type shock, avec suintemenet à travers les boucliers.
+* Ajouts des pouvoirs occultes du companion
 
 ### Règles secrètes :
 * Ajout des règles sur Qlippoths et démons
